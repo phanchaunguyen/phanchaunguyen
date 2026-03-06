@@ -1,5 +1,10 @@
-## Hi there 👋
+## Greeting! 👋
 
+I'm a Backend Developer and current student at HCMUT-VNU, based in Bien Hoa, Vietnam. I enjoy building scalable, efficient server-side applications and diving deep into system architecture.
+
+My main tech stack: Spring boot, websocket, JPA, Postgree, and Redis. My frequently used tools are Docker and Git
+
+📫 Contact me: phanchaunguyen4@gmail.com
 <!--
 **phanchaunguyen/phanchaunguyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
